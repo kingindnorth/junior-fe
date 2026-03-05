@@ -1,0 +1,7 @@
+{
+  "name": "Development",
+  "command": "npm run dev",
+  "cwd": ".",
+  "env": {},
+  "group": "primary"
+}

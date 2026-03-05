@@ -1,0 +1,130 @@
+🟢 SCREEN 9: Passport Verification
+Upload Front & Back
+Drag & drop
+Camera simulation
+Preview with retake
+File size validation
+Mock OCR API
+Return:
+Name
+DOB
+Passport number
+Expiry
+Parent name
+Error States:
+Unreadable
+Name mismatch (if PAN exists)
+DOB mismatch
+Parent name mismatch
+Success:
+Show extracted details card with confirmation CTA
+🟢 SCREEN 10: Financial Details
+Auto-populated fields from mock parent profile API:
+Annual Income dropdown
+Editable
+🟢 SCREEN 11: Nominee Details
+Conditional logic:
+If junior already nominee:
+Show message + auto-filled
+Else:
+Show existing nominee
+Allow edit
+Editable form:
+Name
+Relationship
+DOB
+Address
+Contact
+🟢 SCREEN 12: Digital First Booking (Biometric Only)
+Options:
+Already with agent
+Schedule visit
+Address auto-filled from passport data
+🟢 SCREEN 13: Agent Verification & Aadhaar KYC
+Section 1:
+Agent ID input
+Verify button
+Section 2:
+Illustrated steps
+Section 3:
+E-Reference input
+Mock validation
+Error states:
+DOB mismatch
+Name mismatch
+Already exists
+🟢 SCREEN 14: Address Confirmation
+Permanent Address
+(from Aadhaar mock)
+Communication Address
+Radio:
+Same
+Different (show form)
+🟢 SCREEN 16: Kit Selection
+Card-based UI:
+Instant Kit (only if agent present)
+Personalized Card (6–8 days)
+Address confirmation
+🟢 SCREEN 17: Activation Progress
+Multi-step progress bar
+Animated states
+Polling mock API
+States:
+Processing
+Under review
+Completed
+Failed
+CTA:
+Done / Notify Me
+🟢 SCREEN 18: Success Screen
+Confetti animation
+Account summary
+Masked details
+Download welcome kit CTA
+🧩 SHARED COMPONENTS TO BUILD
+Button (variants)
+Input
+Select
+RadioGroup
+Card
+OTPInput
+StepProgress
+BottomSheet
+Toast
+Modal
+SkeletonLoader
+⚙️ STATE MANAGEMENT REQUIREMENTS
+Persist full journey data
+Resume capability
+Session timeout simulation
+Clear Aadhaar/PAN after completion
+Navigation guard on incomplete steps
+📊 ANALYTICS (Mock)
+Create analytics service:
+trackEvent(name: string, payload?: object)
+Track:
+Screen viewed
+CTA clicked
+Verification success/failure
+Drop-offs
+🛡 ERROR HANDLING
+Implement:
+Inline field errors
+Toast for transient errors
+Full-page fallback error
+Retry buttons
+Graceful API failure handling
+🚀 OUTPUT EXPECTATION
+Production-ready:
+Fully functional UI
+Clean architecture
+Mock API layer
+Easy BE integration
+Strong typing
+Production quality patterns
+If you'd like, I can now generate:
+✅ A simplified version for quick deployment
+✅ Or a more enterprise-architect-level version
+✅ Or a visual system + design tokens prompt
+✅ Or API contract definitions for backend team
+Just tell me which one you want.
